@@ -219,11 +219,11 @@ customer-behavior-analytics
 
 ## 👤 Author
 
-**Sehajpreet Kaur**  
+**Sufiyan Nadaf**  
 Data Analytics & Business Intelligence
 
-- 📧 (sehajpreetkaur5505@gmail.com)
-- 💼 (https://www.linkedin.com/in/sehajpreet-kaur-600aa63a0/)
+- 📧 (suphiyan40@gmail.com)
+- 💼 (https://www.linkedin.com/in/suphiyan-nadaf-62b038216/)
 
 Built as part of my Data Analytics portfolio. Open to freelance projects, feedback, and collaboration.
 
